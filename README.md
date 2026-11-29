@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="./header.svg" alt="Eddy Pacheco - Desarrollador de Software Junior" width="100%" />
-</div>
+
 ### Sobre Mí
 
 Hola, soy **Eddy Pacheco**, **Ingeniero en Informática** (UPTB "Argelia Laya") y **Desarrollador de Software Junior** residenciado en Miranda, Venezuela.
