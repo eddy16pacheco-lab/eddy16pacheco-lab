@@ -1,54 +1,6 @@
-<img width="1000" height="220" alt="gemini-svg" src="https://github.com/user-attachments/assets/7fdc4346-ac06-4833-b9f3-bfccee6388db" />![Uploadi<svg width="1000" height="220" viewBox="0 0 1000 220" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050b14" />
-      <stop offset="50%" stop-color="#0a192f" />
-      <stop offset="100%" stop-color="#020617" />
-    </linearGradient>
-    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00d2ff" stop-opacity="0.1" />
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.6" />
-      <stop offset="100%" stop-color="#00d2ff" stop-opacity="0.1" />
-    </linearGradient>
-  </defs>
-
-  
-  <rect width="1000" height="220" rx="10" fill="url(#bg)" />
-
-  
-  <g stroke="#38bdf8" stroke-opacity="0.18" stroke-width="1.2">
-    <line x1="0" y1="40" x2="280" y2="120" />
-    <line x1="280" y1="120" x2="450" y2="30" />
-    <line x1="450" y1="30" x2="720" y2="160" />
-    <line x1="720" y1="160" x2="1000" y2="60" />
-    <line x1="120" y1="220" x2="350" y2="140" />
-    <line x1="650" y1="0" x2="850" y2="190" />
-    <circle cx="280" cy="120" r="3" fill="#38bdf8" />
-    <circle cx="450" cy="30" r="3" fill="#38bdf8" />
-    <circle cx="720" cy="160" r="3" fill="#38bdf8" />
-    <circle cx="350" cy="140" r="3" fill="#38bdf8" />
-  </g>
-
-  
-  <rect x="60" y="185" width="880" height="2" fill="url(#glow)" />
-
-  
-  <text x="60" y="95" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="3">
-    EDDY PACHECO
-  </text>
-
-  
-  <text x="60" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#38bdf8" letter-spacing="1">
-    DESARROLLADOR DE SOFTWARE JUNIOR
-  </text>
-
-  
-  <text x="60" y="162" font-family="Consolas, monospace" font-size="14" fill="#94a3b8" letter-spacing="0.5">
-    Desarrollo Web  |  React.js  |  Bases de Datos Relacionales  |  IA Aplicada
-  </text>
-</svg>ng gemini-svg.svg…]()
-
-
+<div align="center">
+  <img src="./header.svg" alt="Eddy Pacheco - Desarrollador de Software Junior" width="100%" />
+</div>
 ### Sobre Mí
 
 Hola, soy **Eddy Pacheco**, **Ingeniero en Informática** (UPTB "Argelia Laya") y **Desarrollador de Software Junior** residenciado en Miranda, Venezuela.
